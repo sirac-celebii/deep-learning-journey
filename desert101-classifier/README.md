@@ -93,5 +93,5 @@ Eğitim tamamlandığında model ağırlıkları `saved_model/` klasörüne kayd
 
 
 ## İletişim
-- **LinkedIn:** [Ad Soyad](<LINKEDIN_LINKIN>)
-- **GitHub:** [@<KULLANICI_ADIN>](https://github.com/<KULLANICI_ADIN>)
+- **LinkedIn:** linkedin.com/in/siraccelebii
+- **GitHub:** github.com/sirac-celebii
